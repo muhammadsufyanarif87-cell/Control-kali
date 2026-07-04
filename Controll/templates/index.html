@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Control Tool Login</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,Helvetica,sans-serif;
+}
+
+body{
+    background:#0d1117;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+}
+
+.login-box{
+    width:350px;
+    background:#161b22;
+    padding:35px;
+    border-radius:12px;
+    text-align:center;
+    box-shadow:0 0 20px rgba(0,255,150,.2);
+}
+
+h1{
+    color:#00ff88;
+    margin-bottom:20px;
+}
+
+input{
+    width:100%;
+    padding:12px;
+    margin:10px 0;
+    border:none;
+    border-radius:8px;
+    background:#21262d;
+    color:white;
+    font-size:16px;
+}
+
+input:focus{
+    outline:none;
+    border:1px solid #00ff88;
+}
+
+button{
+    width:100%;
+    padding:12px;
+    margin-top:15px;
+    border:none;
+    border-radius:8px;
+    background:#00ff88;
+    color:#000;
+    font-size:17px;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#00cc6a;
+}
+
+p{
+    color:#8b949e;
+    margin-top:20px;
+    font-size:14px;
+}
+/* Mobile */
+@media (max-width:600px){
+    .login-box{
+        width:90%;
+        padding:25px;
+    }
+
+    h1{
+        font-size:28px;
+    }
+
+    input,
+    button{
+        font-size:16px;
+    }
+}
+
+/* Tablet */
+@media (min-width:601px) and (max-width:992px){
+    .login-box{
+        width:420px;
+    }
+}
+
+/* Laptop */
+@media (min-width:993px){
+    .login-box{
+        width:400px;
+    }
+}
+
+/* Large TV / Desktop */
+@media (min-width:1600px){
+    .login-box{
+        width:520px;
+        padding:45px;
+    }
+
+    h1{
+        font-size:40px;
+    }
+
+    input,
+    button{
+        font-size:20px;
+    }
+}
+</style>
+
+</head>
+<body>
+
+<div class="login-box">
+
+<h1>Control Tool</h1>
+
+<form action="/" method="POST">
+
+<input
+type="text"
+name="username"
+placeholder="Username"
+required>
+
+<input
+type="password"
+name="password"
+placeholder="Password"
+required>
+
+<button type="submit" value="Login">Login</button>
+
+</form>
+
+<p>Version 0.1</p>
+
+</div>
+<script>
+    alert("Find password username is admin and password find to use hydra Good Lock")
+</script>
+</body>
+</html>
